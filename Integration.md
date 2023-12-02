@@ -4,7 +4,7 @@ This page contains information and sample code for ensuring that your mod, be it
 ## Finding a Mod
 In order to operate on Orcs Plus, you will first need to find the mod at runtime. The Community Library's Integration page has a tutorial on how to do this: https://github.com/ilikegoodfood/CommunityLib/wiki/Integration#finding-a-mod
 
-## Registering Settlement Types for Waystations
+## Registering Settlement Types for Orc Waystations
 Waystations were developed as a means of preventing orc hordes form getting geographically boxed in by single tile settlements, such as Witched Covens and Natural Wonders. Which settlements orcs can build a waystaion in is strictly controlled through the use of a settlement type whitelist and a subsettlement type blacklist.
 
 The data is stored in a `Dictionary<Type, HashSet<Type>>`. The Key is the exact type of the settlement that they can build a waystation in (they will not overrite subtypes unless they are also registered), and the Value is a collection (HashSet) of Subsettlement Types that will block construction.
