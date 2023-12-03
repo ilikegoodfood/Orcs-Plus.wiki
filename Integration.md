@@ -56,3 +56,9 @@ A non-dependent mod must use reflection to dynamically aquire a reference to the
 
 The function will only fail if the Type you passed in is not a substype of `Subsettlement`.
 If the settlement type has already been registered, and you pass in a blacklist, it will automatically add the new items to the existing blacklist without duplicates.
+
+**NOTE:** Try not to be overzelous in utalising the subsettlement blacklist, and try to be generous in registering settlement types. The waystations exist to prevent orcs from becoming geographically locked off as a result of minor settlements that are either un-removable, or undesireable to remove. To paraphrase the game's devloper himself (BoddyTwoHands):
+
+"A Location is a big place. It contains a lot more than just the single settlement listed there. There is plenty of room for human villages around the Elder Tomb. The Chosen One's home location sometimes being the Elder Tomb is not a bug."
+
+By extension, an orc outpost, which is little more than a warehouse hidden at the Location, could easily fit in and coexist at the same location as a Deep One Sanctum, a Dragon's Layer, a Demon Pit, a Witches Coven, and so on.
