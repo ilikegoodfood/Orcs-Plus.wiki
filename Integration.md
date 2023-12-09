@@ -42,7 +42,7 @@ A non-dependent mod must use reflection to dynamically aquire a reference to the
 ```csharp
 // Inside if-statement or switch-case of "getModKernel" function for "Orcs_Plus" namespace
     // This line dynamically gets a reference to the function that you are about to call (MethodInfo), based on it's name and parameters.
-    MethodInfo MI_registerSettlementTypeForOrcWaystation = kernel.GetType().GetMethod("registerSettlementTypeForOrcWaystation", new Type[] { typeof(Type), typeof(HashSet<Type>) });
+    MethodInfo MI_registerSettlementTypeForOrcWaystation = kernel.GetType().GetMethod("registerSettlementTypeForOrcWaystation", new Type[] { typeof(Type), typeof(HashSet<Type>) }, false);
 
     // The parameters object array contains the parameters that will be passed into the function.
     object[] parameters = new object[] { typeof(Set_ExampleRuin), new HashSet<Type> { typeof(Sub_HauntedRuin) } };
